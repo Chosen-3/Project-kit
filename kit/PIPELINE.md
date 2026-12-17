@@ -1,6 +1,6 @@
 # Kit pipeline
 
-Every Friday at 3:00 AM Central, Windows Task Scheduler on the author's PC runs Claude Code headless (`claude -p "/kit-refresh"`) in `~\Projects\Personal\Agent-Kit-Pipeline`. It re-verifies kit/KIT.md and kit/layout.json against official Anthropic sources, applies confirmed changes, removes stale practices, logs to CHANGELOG.md, commits and pushes.
+Every Friday at 3:00 AM Central, Windows Task Scheduler on the author's PC runs Claude Code headless (`claude -p "/kit-refresh"`) in `~\Projects\Personal\Project-Kit-Pipeline`. It re-verifies kit/KIT.md and kit/layout.json against official Anthropic sources, applies confirmed changes, removes stale practices, logs to CHANGELOG.md, commits and pushes.
 
 ## Weekly run
 
@@ -45,7 +45,7 @@ New skills and repos: at most 2 per run, only Tier 1, or Tier 2 with a stated li
 
 | Piece | Setting |
 | --- | --- |
-| Project | `~\Projects\Personal\Agent-Kit-Pipeline` (git repo) |
+| Project | `~\Projects\Personal\Project-Kit-Pipeline` (git repo) |
 | Procedure | `.claude\skills\kit-refresh\SKILL.md`; edit it to change the run |
 | Runner | `run-weekly.ps1`, called by Task Scheduler task "Agent kit weekly refresh", Fridays 3:00 AM, wakes the PC, runs late if missed |
 | Permissions | `.claude\settings.json` allow-list; anything else is refused in headless mode |

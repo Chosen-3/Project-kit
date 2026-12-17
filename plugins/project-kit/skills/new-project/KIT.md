@@ -4,7 +4,7 @@ Set Claude Code up inside the project it works on: a `CLAUDE.md`, a `docs/PROJEC
 
 Last reviewed: 2026-12-11, weekly refresh against the Claude Code docs (memory, settings, skills, subagents, plugins, permission modes); changelog checked through v2.1.345. Added by hand since then, not by a weekly run: the layout table, the `docs/PROJECT.md` and Claude Project pack templates and the optional-file templates on 2026-12-16, from the pages in `layout.json`'s `sources` map; the `docs/anthropic/` guides on 2026-12-16, re-checked on 2026-12-17.
 
-Refreshed weekly by Claude Code, Fridays 3:00 AM Central, on the author's PC (`~\Projects\Personal\Agent-Kit-Pipeline`). Each run re-verifies any [checked] claim older than 28 days and removes what no longer holds. How it runs: [PIPELINE.md](PIPELINE.md). Changes: [CHANGELOG.md](../CHANGELOG.md). The public copy is exported from that private repo by hand, so it can trail a run by some days.
+Refreshed weekly by Claude Code, Fridays 3:00 AM Central, on the author's PC (`~\Projects\Personal\Project-Kit-Pipeline`). Each run re-verifies any [checked] claim older than 28 days and removes what no longer holds. How it runs: [PIPELINE.md](PIPELINE.md). Changes: [CHANGELOG.md](../CHANGELOG.md). The public copy is exported from that private repo by hand, so it can trail a run by some days.
 
 ## Why projects, not standalone agents
 
@@ -550,7 +550,7 @@ Set up Claude Code in one project folder so that nothing is missed: the goal is 
 
 First ask me for the project folder (new or existing) and its purpose in one sentence. Wait for my answer.
 
-You need three files from the Project-kit repo (on the author's PC: ~\Projects\Personal\Agent-Kit-Pipeline): kit\KIT.md (the templates), kit\layout.json (every file, when it is needed and where it takes effect) and plugins\project-kit\skills\new-project\scripts\check-layout.mjs (the checker).
+You need three files from the Project-kit repo (on the author's PC: ~\Projects\Personal\Project-Kit-Pipeline): kit\KIT.md (the templates), kit\layout.json (every file, when it is needed and where it takes effect) and plugins\project-kit\skills\new-project\scripts\check-layout.mjs (the checker).
 
 Work through the stages in order. Do not leave a stage until its exit check passes. Keep what already exists: add missing sections to existing files instead of replacing them, and list every file you changed.
 
