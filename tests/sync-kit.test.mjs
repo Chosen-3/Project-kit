@@ -102,7 +102,7 @@ test('--check exits 0 on a synced tree and 1 after KIT.md or the catalog changes
     writeFileSync(kit, readFileSync(kit, 'utf8') + '\nA new line.\n', 'utf8');
     const a = sync(t.root, '--check');
     assert.equal(a.code, 1);
-    assert.match(a.out, /STALE {2}plugins\/agent-kit\/skills\/new-project\/KIT\.md/);
+    assert.match(a.out, /STALE {2}plugins\/project-kit\/skills\/new-project\/KIT\.md/);
     assert.doesNotMatch(a.out, /STALE {2}kit\/KIT\.md/);
 
     assert.equal(sync(t.root).code, 0);
@@ -113,7 +113,7 @@ test('--check exits 0 on a synced tree and 1 after KIT.md or the catalog changes
     const b = sync(t.root, '--check');
     assert.equal(b.code, 1);
     assert.match(b.out, /STALE {2}kit\/KIT\.md/);
-    assert.match(b.out, /STALE {2}plugins\/agent-kit\/skills\/new-project\/layout\.json/);
+    assert.match(b.out, /STALE {2}plugins\/project-kit\/skills\/new-project\/layout\.json/);
   } finally { t.done(); }
 });
 

@@ -10,7 +10,7 @@ Every Friday at 3:00 AM Central, Windows Task Scheduler on the author's PC runs 
 4. **Verify blind.** A fresh subagent gets only the candidates and URLs, opens each, marks CONFIRMED or REJECTED. Only CONFIRMED go ahead.
 5. **Sweep for staleness.** The rules below.
 6. **Apply.** At most 10 edits; a changed row in layout.json counts as one. Change a layout row in layout.json, never between the `layout:start` and `layout:end` markers in KIT.md, which the sync script rewrites. Bigger changes go to "Proposals for the owner" in the run report. Update "Last reviewed" and re-date the Claude prompt.
-7. **Log.** CHANGELOG.md entry, runs/YYYY-MM-DD.md, snapshots/YYYY-MM-DD.md, `node tools/sync-kit.mjs` (renders the layout table and copies KIT.md and layout.json into the agent-kit plugin) then `node tools/sync-kit.mjs --check`, which must exit 0, git commit, then a fresh blind push-reviewer. The run never pushes: `run-weekly.ps1` pushes only when the reviewer's PASS is recorded for HEAD.
+7. **Log.** CHANGELOG.md entry, runs/YYYY-MM-DD.md, snapshots/YYYY-MM-DD.md, `node tools/sync-kit.mjs` (renders the layout table and copies KIT.md and layout.json into the project-kit plugin) then `node tools/sync-kit.mjs --check`, which must exit 0, git commit, then a fresh blind push-reviewer. The run never pushes: `run-weekly.ps1` pushes only when the reviewer's PASS is recorded for HEAD.
 8. **Report.** Final output saved to runs/YYYY-MM-DD-HHmmss-output.txt.
 
 ## Source tiers

@@ -1,5 +1,0 @@
-{
-  "name": "agent-kit",
-  "description": "Claude Code project starter kit: /agent-kit:new-project sets up Claude Code in a project folder from the weekly-verified KIT.md, writes the goal and the tools down, records a decision for every file in the layout, and checks it with a script",
-  "author": { "name": "Chosen-3" }
-}

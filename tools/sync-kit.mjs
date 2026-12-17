@@ -2,7 +2,7 @@
 // Keeps the generated and copied kit files in step.
 //
 //   node tools/sync-kit.mjs            validate kit/layout.json, render its table into kit/KIT.md,
-//                                      copy KIT.md and layout.json into the agent-kit plugin
+//                                      copy KIT.md and layout.json into the project-kit plugin
 //   node tools/sync-kit.mjs --check    change nothing; exit 1 and name each file that would change
 //   --root <dir>                       work on another copy of the repo (tests use this)
 //
@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 
 export const START = '<!-- layout:start -->';
 export const END = '<!-- layout:end -->';
-export const PLUGIN_DIR = 'plugins/agent-kit/skills/new-project';
+export const PLUGIN_DIR = 'plugins/project-kit/skills/new-project';
 const EFFECTS = ['yes', 'no', 'part', 'on demand', 'unknown'];
 const PLACES = ['local', 'cloud', 'thread'];
 const TAG = /^(checked|reasoned) \d{4}-\d{2}-\d{2}$/;

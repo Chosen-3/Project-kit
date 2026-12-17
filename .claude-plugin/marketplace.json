@@ -1,14 +1,14 @@
 {
-  "name": "agent-kit",
+  "name": "project-kit",
   "owner": {
     "name": "Chosen-3"
   },
-  "description": "Claude Code project starter kit: the agent-kit plugin sets up Claude Code in a project from a verified kit and checks the result with a script.",
+  "description": "Claude Code project starter kit: the project-kit plugin sets up Claude Code in a project from a verified kit and checks the result with a script.",
   "plugins": [
     {
-      "name": "agent-kit",
-      "source": "./plugins/agent-kit",
-      "description": "Sets up Claude Code in a project folder with /agent-kit:new-project: the goal and tools in docs/PROJECT.md, a decision for every file in the kit's layout, CLAUDE.md, a project skill with checks and a verifier agent, checked by a layout script"
+      "name": "project-kit",
+      "source": "./plugins/project-kit",
+      "description": "Sets up Claude Code in a project folder with /project-kit:new-project: the goal and tools in docs/PROJECT.md, a decision for every file in the kit's layout, CLAUDE.md, a project skill with checks and a verifier agent, checked by a layout script"
     }
   ]
 }

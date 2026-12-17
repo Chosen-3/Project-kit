@@ -1,4 +1,4 @@
-// Tests for plugins/agent-kit/skills/new-project/scripts/check-layout.mjs.
+// Tests for plugins/project-kit/skills/new-project/scripts/check-layout.mjs.
 // Each test builds a project in a temp folder, changes one thing from a known-good project,
 // and expects exactly one rule to fail. Run: node --test tests/*.test.mjs
 
@@ -11,7 +11,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SKILL_DIR = join(ROOT, 'plugins/agent-kit/skills/new-project');
+const SKILL_DIR = join(ROOT, 'plugins/project-kit/skills/new-project');
 const SCRIPT = join(SKILL_DIR, 'scripts/check-layout.mjs');
 const CATALOG = JSON.parse(readFileSync(join(SKILL_DIR, 'layout.json'), 'utf8'));
 const PROJECT = 'demo-app';

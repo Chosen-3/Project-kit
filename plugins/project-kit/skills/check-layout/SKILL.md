@@ -1,6 +1,6 @@
 ---
 name: check-layout
-description: Re-check a project's .claude/kit-layout.json and the files it keeps with the agent-kit layout checker. Use when asked to check a project's layout or setup.
+description: Re-check a project's .claude/kit-layout.json and the files it keeps with the project-kit layout checker. Use when asked to check a project's layout or setup.
 argument-hint: [project folder]
 ---
 
@@ -14,7 +14,7 @@ Arguments: $ARGUMENTS
 2. Run `node "${CLAUDE_SKILL_DIR}/../new-project/scripts/check-layout.mjs" "<folder>"`.
 3. Show its output as printed. The last line is `LAYOUT: PASS` or `LAYOUT: FAIL (n failed)`.
 4. On a fail, say for each `FAIL` line which file to change and how. Fix nothing unless asked.
-5. If the folder has no `.claude/kit-layout.json`, say so and name `/agent-kit:new-project <folder> <purpose>` as the way to set it up.
+5. If the folder has no `.claude/kit-layout.json`, say so and name `/project-kit:new-project <folder> <purpose>` as the way to set it up.
 
 ## Verify
 
