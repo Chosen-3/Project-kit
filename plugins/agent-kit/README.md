@@ -3,7 +3,7 @@
 Claude Code plugin that sets up Claude Code in a project folder from the starter kit, so that nothing is missed and a script proves it.
 
 ```powershell
-claude plugin install agent-kit --marketplace Chosen-3/agent-kit
+claude plugin install agent-kit --marketplace Chosen-3/Project-kit
 ```
 
 Then, in Claude Code: `/agent-kit:new-project <folder> <purpose>`. In a new or existing folder it works through the staged "Claude prompt" in `KIT.md`:

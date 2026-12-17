@@ -2,9 +2,9 @@
 
 Set Claude Code up inside the project it works on: a `CLAUDE.md`, a `docs/PROJECT.md` that writes down the goal and the tools the work needs, a project skill that ends in checks, a `verifier` agent, and a small settings file. Every other file a project can carry has a row in the layout table below; the setup records a decision for each row, and a script checks that nothing was missed. Work that repeats becomes a pipeline in the same project. Tags: **[checked YYYY-MM-DD, source]** = read in an official Anthropic source on that date. **[reasoned YYYY-MM-DD]** = judgment or recall, not verified. **[measured YYYY-MM-DD, where]** = observed in a real run on that date; no official source covers it. Undated tags count as checked 2026-12-01.
 
-Last reviewed: 2026-12-11, weekly refresh against the Claude Code docs (memory, settings, skills, subagents, plugins, permission modes); changelog checked through v2.1.345. The layout table, the `docs/PROJECT.md` and Claude Project pack templates and the optional-file templates were added by hand on 2026-12-16 from the pages in `layout.json`'s `sources` map.
+Last reviewed: 2026-12-11, weekly refresh against the Claude Code docs (memory, settings, skills, subagents, plugins, permission modes); changelog checked through v2.1.345. Added by hand since then, not by a weekly run: the layout table, the `docs/PROJECT.md` and Claude Project pack templates and the optional-file templates on 2026-12-16, from the pages in `layout.json`'s `sources` map; the `docs/anthropic/` guides on 2026-12-16, re-checked on 2026-12-17.
 
-Refreshed weekly by Claude Code, Fridays 3:00 AM Central, on the author's PC (`~\Projects\Personal\Agent-Kit-Pipeline`). Each run re-verifies any [checked] claim older than 28 days and removes what no longer holds. How it runs: [PIPELINE.md](PIPELINE.md). Changes: [CHANGELOG.md](../CHANGELOG.md).
+Refreshed weekly by Claude Code, Fridays 3:00 AM Central, on the author's PC (`~\Projects\Personal\Agent-Kit-Pipeline`). Each run re-verifies any [checked] claim older than 28 days and removes what no longer holds. How it runs: [PIPELINE.md](PIPELINE.md). Changes: [CHANGELOG.md](../CHANGELOG.md). The public copy is exported from that private repo by hand, so it can trail a run by some days.
 
 ## Why projects, not standalone agents
 
@@ -317,7 +317,7 @@ Run the stages in order. Don't leave a stage until its exit check passes.
 1. <...>
 ```
 
-This repo is one: `/kit-refresh` is its pipeline skill, a fresh verifier checks each kit edit, and a scheduled task runs it every Friday.
+The private repo this kit is kept in is one: `/kit-refresh` is its pipeline skill, a fresh verifier checks each kit edit, and a scheduled task runs it every Friday. That skill and task stay in the private repo; the public copy holds only what they produce.
 
 ## .claude/settings.json
 
@@ -540,7 +540,7 @@ Every session's first request carries your CLAUDE.md files, memory index, and th
 
 Prompt rebuilt 2026-12-16 around the full layout. It now works in seven stages, each with an exit check: survey the folder, write the goal, list the tools with a status, record a decision for every row of `layout.json` in `.claude\kit-layout.json`, write the files, run `check-layout.mjs` until it prints `LAYOUT: PASS`, and report. It writes `docs\PROJECT.md` in every project and a Claude Project pack when one is decided, and gathers every step only the owner can do into one Needs the owner list. Kept from 2026-12-11: an existing `AGENTS.md` is imported from `CLAUDE.md` with `@AGENTS.md` ([memory#agents-md](https://code.claude.com/docs/en/memory#agents-md)), and every file is written as UTF-8, since PowerShell 5.1's `>` writes UTF-16. [reasoned 2026-12-16]
 
-With the **agent-kit** plugin installed (`claude plugin install agent-kit --marketplace Chosen-3/agent-kit`), run `/agent-kit:new-project <folder> <purpose>` instead: it follows these steps with the plugin's copy of this file, which updates after each refresh. `/agent-kit:check-layout <folder>` runs the checker again on a project that is already set up. Without the plugin, paste the prompt into Claude Code started in the project folder, or in its parent folder for a new project. It reads the templates from this file, so nothing else needs pasting.
+With the **agent-kit** plugin installed (`claude plugin install agent-kit --marketplace Chosen-3/Project-kit`), run `/agent-kit:new-project <folder> <purpose>` instead: it follows these steps with the plugin's copy of this file, which updates after each refresh. `/agent-kit:check-layout <folder>` runs the checker again on a project that is already set up. Without the plugin, paste the prompt into Claude Code started in the project folder, or in its parent folder for a new project. It reads the templates from this file, so nothing else needs pasting.
 
 The setup writes into the project's `.claude\` folder, which Claude Code protects: in default and `acceptEdits` modes it asks before each write there, even with an allow rule, and in `dontAsk` mode it refuses them. Approve them, or pick the option that allows edits to the project's `.claude` folder for the session. [checked 2026-12-09, [permission-modes](https://code.claude.com/docs/en/permission-modes)]
 

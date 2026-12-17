@@ -4,6 +4,7 @@ Newest first. One section per Friday run.
 
 ## 2026-12-17
 - Added: `docs/anthropic/` (Anthropic's best practice for project setup and for writing build prompts, each dated, plus the research notes); the Friday run re-reads its pages and updates the "Re-checked" dates.
+- Changed: the public repo is renamed `Chosen-3/Project-kit`. KIT.md's "Last reviewed" header now says which parts were added by hand since the last weekly run, and the pipeline example no longer claims the public copy runs `/kit-refresh`.
 - Proposals: none.
 
 ## 2026-12-16

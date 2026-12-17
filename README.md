@@ -15,7 +15,7 @@ Anthropic's own guidance, dated, is in [docs/anthropic/](docs/anthropic/): how t
 You need [Claude Code](https://code.claude.com) and a GitHub account. In a terminal:
 
 ```powershell
-claude plugin install agent-kit --marketplace Chosen-3/agent-kit
+claude plugin install agent-kit --marketplace Chosen-3/Project-kit
 ```
 
 Then, in Claude Code: `/agent-kit:new-project <folder> <purpose>`. It keeps files that already exist, adds what is missing, makes one first commit in a new repo, and never pushes.
