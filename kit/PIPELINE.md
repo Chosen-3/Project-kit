@@ -47,7 +47,7 @@ New skills and repos: at most 2 per run, only Tier 1, or Tier 2 with a stated li
 | --- | --- |
 | Project | `~\Projects\Personal\Project-Kit-Pipeline` (git repo) |
 | Procedure | `.claude\skills\kit-refresh\SKILL.md`; edit it to change the run |
-| Runner | `run-weekly.ps1`, called by Task Scheduler task "Agent kit weekly refresh", Fridays 3:00 AM, wakes the PC, runs late if missed |
+| Runner | `run-weekly.ps1`, called by Task Scheduler task "Project kit weekly refresh", Fridays 3:00 AM, wakes the PC, runs late if missed |
 | Permissions | `.claude\settings.json` allow-list; anything else is refused in headless mode |
 | Auth | `CLAUDE_CODE_OAUTH_TOKEN` user environment variable from `claude setup-token` |
 | By hand | Open Claude Code in the folder and type `/kit-refresh` |

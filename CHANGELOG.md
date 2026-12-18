@@ -6,6 +6,7 @@ Newest first. One section per Friday run.
 - Added: `docs/anthropic/` (Anthropic's best practice for project setup and for writing build prompts, each dated, plus the research notes); the Friday run re-reads its pages and updates the "Re-checked" dates.
 - Changed: the public repo is renamed `Chosen-3/Project-kit`. KIT.md's "Last reviewed" header now says which parts were added by hand since the last weekly run, and the pipeline example no longer claims the public copy runs `/kit-refresh`.
 - Changed: the plugin is renamed `project-kit` (folder `plugins/project-kit/`, commands `/project-kit:new-project` and `/project-kit:check-layout`). The public marketplace is now named `project-kit` too. To move over, run `claude plugin uninstall agent-kit@agent-kit`, then install `project-kit` from the same marketplace.
+- Changed: the Task Scheduler task is renamed "Project kit weekly refresh", and the failure alert's tag is now `[project-kit]`.
 - Proposals: none.
 
 ## 2026-12-16
